@@ -1,6 +1,6 @@
 # Olá 👋
 
-Sou um **Desenvolvedor Java** focado na criação de sistemas de API REST com framework Spring. Além disso, tenho experiência com Java + JavaFX para desktop e conhecimento em desenvolvimento web fullstack com JSF, PrimeFaces e Jakarta EE.
+Sou um **Desenvolvedor Java** focado na criação de sistemas de API REST com framework Spring. Além disso, tenho experiência com Java + JavaFX para desktop, desenvolvimento web fullstack com JSF, PrimeFaces e Jakarta EE, e também com TypeScript, Node.js e Bun.
 
 ---
 
@@ -14,12 +14,15 @@ Sou um **Desenvolvedor Java** focado na criação de sistemas de API REST com fr
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
 
 **Front-end**
 
 ![JSF](https://img.shields.io/badge/JSF-E33332?style=for-the-badge)
 ![PrimeFaces](https://img.shields.io/badge/PrimeFaces-212121?style=for-the-badge)
 ![JavaFX](https://img.shields.io/badge/JavaFX-273B4D?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 **Ferramentas**
 
